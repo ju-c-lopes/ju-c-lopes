@@ -32,11 +32,11 @@ Hoje, canalizo essa visão em projetos que unem **backend, pipelines CI/CD e clo
 
 <!--STATS-START-->
 ## 📊 **GitHub Stats**
-- 👥 Followers: **`93`**
+- 👥 Followers: **`92`**
 - 📦 Public Repositories: **`135`**
 - 🌟 Earned stars: **`6`**
 - 💬 Most used languages: **`Python, JavaScript, HTML`**
-- 🕓 Latest update: **`2026-12-03 02:56 America/Sao_Paulo`**
+- 🕓 Latest update: **`2026-12-23 09:55 America/Sao_Paulo`**
 <!--STATS-END-->
 
 ---
